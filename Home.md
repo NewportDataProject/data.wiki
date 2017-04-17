@@ -2,4 +2,4 @@ This is the wiki for the data repository.
 
 Read more about the motivation behind the design [here](https://github.com/NewportDataProject/data/wiki/Why-GitHub%3F).  
 Find the roadmap [here](https://github.com/NewportDataProject/data/wiki/Roadmap).  
-Information about the source code is in the [README]().
+Information about the source code is in the [README](https://github.com/NewportDataProject/data/blob/master/README.md).
