@@ -14,6 +14,8 @@ This is a simple list of existing data repositories and portals. Please add any 
 * [NOAA National Climactic Data Center Data Access](https://www.ncdc.noaa.gov/data-access)
 * [Newport Open Tree Map](https://www.opentreemap.org/rhodytrees/map/?z=11/41.5900/-71.3253)
 * [Census Bureau Tiger Data](https://www.census.gov/geo/maps-data/data/tiger.html)
+* [PyNASA](https://bmtgoncalves.github.io/pyNASA/) - python library
+* [USASpending.gov](https://www.usaspending.gov/Pages/Default.aspx) - where federal money goes
 * [RIGIS Data](http://www.rigis.org/data) including [BEACHSAMP Sea Level Rise Shapefiles](http://www.rigis.org/data/stormtools)
 * http://www.rigis.org/data/RIPTAroutes
 
