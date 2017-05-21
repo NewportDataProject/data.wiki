@@ -4,6 +4,7 @@ This is a simple list of existing data repositories and portals. Please add any 
 
 * [data.gov](http://www.data.gov)
 * [data.mil](http://www.data.mil)
+* [RI Treasury Data Portal](http://data.treasury.ri.gov/)
 * [City of Newport Financial Data](https://newportri.opengov.com/transparency#/)
 * [Providence Data Portal](http://data.providenceri.gov)
 * [Fish Data](https://safis.accsp.org:8443/accsp_prod/f?p=1490:1:11653114623837:::::)
