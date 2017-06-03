@@ -20,6 +20,7 @@ This is a simple list of existing data repositories and portals. Please add any 
 * [USASpending.gov](https://www.usaspending.gov/Pages/Default.aspx) - where federal money goes
 * [RIGIS Data](http://www.rigis.org/data) including [BEACHSAMP Sea Level Rise Shapefiles](http://www.rigis.org/data/stormtools)
 * http://www.rigis.org/data/RIPTAroutes
+* [Free Satellite Imagery](http://gisgeography.com/free-satellite-imagery-data-list/)
 
 Another aggregation of sources (and I'm guessing there are many, many more):
 
