@@ -1,3 +1,6 @@
+# The Portal Has Moved!
+## Please go to [github.com/NewportDataPortal](https://github.com/newportdataportal) to find our datasets.
+
 This is the wiki for the data repository.  
 
 * Read more about the motivation behind the design [here](https://github.com/NewportDataProject/data/wiki/Why-GitHub%3F).  
