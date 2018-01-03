@@ -22,6 +22,7 @@ This is a simple list of existing data repositories and portals. Please add any 
 * [RIGIS Data](http://www.rigis.org/data) including [BEACHSAMP Sea Level Rise Shapefiles](http://www.rigis.org/data/stormtools)
 * http://www.rigis.org/data/RIPTAroutes
 * [Free Satellite Imagery](http://gisgeography.com/free-satellite-imagery-data-list/)
+* [Yet Another Computer Vision Index To Datasets](http://riemenschneider.hayko.at/vision/dataset/index.php)
 
 Another aggregation of sources (and I'm guessing there are many, many more):
 
