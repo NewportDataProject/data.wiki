@@ -27,3 +27,4 @@ This is a simple list of existing data repositories and portals. Please add any 
 Another aggregation of sources (and I'm guessing there are many, many more):
 
 * https://github.com/caesar0301/awesome-public-datasets
+* [The Quartz Directory of Essential Data](https://docs.google.com/spreadsheets/d/1hU7Snj4KZ-ppyy388l-sV4I26n4yGVb8xYnygPOS-5k/edit?usp=sharing) - a compilation of datasets, listing features including granularity and frequency
