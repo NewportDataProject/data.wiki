@@ -21,9 +21,9 @@ This is a simple list of existing data repositories and portals. Please add any 
 * [PyNASA](https://bmtgoncalves.github.io/pyNASA/) - python library
 * [USASpending.gov](https://www.usaspending.gov/Pages/Default.aspx) - where federal money goes
 * [RIGIS Data](http://www.rigis.org/data) including [BEACHSAMP Sea Level Rise Shapefiles](http://www.rigis.org/data/stormtools)
-* http://www.rigis.org/data/RIPTAroutes
 * [Free Satellite Imagery](http://gisgeography.com/free-satellite-imagery-data-list/)
 * [Yet Another Computer Vision Index To Datasets](http://riemenschneider.hayko.at/vision/dataset/index.php)
+* [Federal Emergency Management Agency Data Feeds](https://www.fema.gov/data-feeds)
 
 Another aggregation of sources (and I'm guessing there are many, many more):
 
